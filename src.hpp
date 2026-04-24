@@ -3,6 +3,10 @@
 #include <iostream>
 #include <cstddef>
 
+using std::cin;
+using std::cout;
+using std::endl;
+
 struct Permutation { // 置换
     int* mapping; // 我觉得这里存啥你应该知道
     size_t size; // 上面那个数组的长度
